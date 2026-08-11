@@ -1,0 +1,35 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-08-07T03:05:59Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.28"
+  },
+  "name": "LIB_EGF_API-imx9_dcc_linux_v1.0",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/fbb69112-e3d6-4f9b-bf77-528f791b5462",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-fbb69112-e3d6-4f9b-bf77-528f791b5462",
+      "name": "LIB_EGF_API",
+      "versionInfo": "imx9_dcc_linux_v1.0",
+      "licenseConcluded": "(BSD-3-Clause)",
+      "licenseDeclared": "(BSD-3-Clause)",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-fbb69112-e3d6-4f9b-bf77-528f791b5462"
+    }
+  ]
+}
